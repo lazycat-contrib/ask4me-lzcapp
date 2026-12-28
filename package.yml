@@ -1,16 +1,14 @@
 package: community.lazycat.app.ask4me
-version: 0.2.4
+version: 0.3.1
 name: Ask4Me
 description: "Single request, complete the human-in-the-loop"
 min_os_version: 1.5.0
 author: easychen
 license: MIT
 homepage: https://github.com/easychen/ask4me
-
 permissions:
   required:
     - net.internet
-
 locales:
   zh:
     name: "Ask4Me"
